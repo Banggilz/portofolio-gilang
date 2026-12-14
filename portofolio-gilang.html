@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gilang Rahmadani – Portofolio Web &amp; Mobile Developer</title>
+<meta name="claude:search" content="Portofolio pribadi Gilang Rahmadani, mahasiswa Teknik Informatika yang melamar posisi magang atau junior developer web dan mobile. Memuat keahlian, proyek dengan demo langsung (sistem manajemen coffee shop, tugas Pemrograman Berbasis Komponen), pendidikan, dan kontak email. Tampilan modern gelap-terang ala situs portofolio developer.">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = { theme: { extend: { colors: {
+  bg: 'light-dark(#faf8f5, #12100f)', card: 'light-dark(#ffffff, #1c1917)',
+  tx: 'light-dark(#1f1d1a, #f3eee7)', mut: 'light-dark(#6b655d, #a8a096)',
+  ac: 'light-dark(#c2410c, #fb923c)', ac2: 'light-dark(#be185d, #f472b6)',
+  bd: 'light-dark(#e7e1d8, #302b27)' } } } }
+</script>
+<style type="text/tailwindcss">
+:root { color-scheme: light dark; box-sizing: border-box; padding-block: env(safe-area-inset-top, 0px) env(safe-area-inset-bottom, 0px); }
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+@layer components {
+  .sec { @apply mt-20; & h2 { @apply font-sans text-sm font-semibold uppercase tracking-[.2em] text-ac mb-6 flex items-center gap-3; &::after { content: ""; @apply h-px flex-1 bg-bd; } } }
+  .btn { @apply font-sans text-sm font-medium px-5 py-2.5 rounded-full border border-bd bg-card no-underline transition hover:-translate-y-0.5 hover:border-ac; &.fill { @apply border-transparent text-white bg-gradient-to-r from-ac to-ac2; } }
+  .card { @apply bg-card border border-bd rounded-2xl overflow-hidden transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:border-ac; }
+  .chip { @apply font-sans text-xs px-2.5 py-1 rounded-full bg-bg border border-bd text-mut; }
+  .reveal { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% cover 25%; }
+}
+@keyframes rise { from { opacity: 0; translate: 0 2rem; } }
+@media (prefers-reduced-motion: reduce) { .reveal { animation: none; } }
+</style>
+</head>
+<body class="bg-bg text-tx font-sans leading-relaxed antialiased">
+
+<nav class="sticky top-0 z-10 backdrop-blur bg-bg/80 border-b border-bd pt-[env(safe-area-inset-top)]">
+  <div class="mx-auto max-w-4xl px-5 h-14 flex items-center justify-between text-sm">
+    <a href="#top" class="font-bold">GR<span class="text-ac">.</span></a>
+    <div class="flex gap-5 text-mut">
+      <a href="#proyek" class="hover:text-ac">Proyek</a>
+      <a href="#keahlian" class="hover:text-ac">Keahlian</a>
+      <a href="#kontak" class="hover:text-ac">Kontak</a>
+    </div>
+  </div>
+</nav>
+
+<main id="top" class="mx-auto max-w-4xl px-5 pb-16">
+
+<header class="pt-16 md:pt-24 grid md:grid-cols-[1fr_auto] gap-8 items-center">
+  <div>
+    <p class="inline-flex items-center gap-2 text-sm text-mut border border-bd bg-card rounded-full px-3 py-1">
+      <span class="size-2 rounded-full bg-green-500 animate-pulse"></span> Terbuka untuk magang &amp; junior developer
+    </p>
+    <h1 class="mt-5 text-[clamp(2.4rem,8vw,4.5rem)] font-extrabold leading-[1.05] tracking-tight text-balance">
+      Halo, saya <span class="bg-gradient-to-r from-ac to-ac2 bg-clip-text text-transparent">Gilang Rahmadani</span>
+    </h1>
+    <p class="mt-2 text-lg text-mut">Web &amp; Mobile Developer · Pekanbaru</p>
+    <p class="mt-5 max-w-xl text-pretty">Mahasiswa Teknik Informatika Universitas Islam Riau. Saya mengembangkan aplikasi berbasis web dan mobile yang rapi, mudah dipakai, dan menyelesaikan masalah nyata di lapangan, dari analisis kebutuhan, perancangan sistem, implementasi, sampai pengujian.</p>
+    <div class="flex flex-wrap gap-3 mt-7">
+      <a class="btn fill" href="mailto:gilangrahmadani013@gmail.com">Hubungi Saya</a>
+      <a class="btn" href="#proyek">Lihat Proyek ↓</a>
+      <a class="btn" href="https://github.com/Banggilz" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/gilang-rahmadani-53415135b/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+  <div class="hidden md:grid size-40 rounded-3xl bg-gradient-to-br from-ac to-ac2 place-items-center text-6xl font-black text-white rotate-3 shadow-2xl">GR</div>
+</header>
+
+<section id="proyek" class="sec">
+  <h2>Proyek</h2>
+  <div id="projects" class="grid md:grid-cols-2 gap-5"></div>
+</section>
+
+<section id="keahlian" class="sec">
+  <h2>Keahlian</h2>
+  <div id="skills" class="grid sm:grid-cols-3 gap-5"></div>
+</section>
+
+<section class="sec">
+  <h2>Pendidikan</h2>
+  <article class="card reveal p-6 flex gap-4 items-start">
+    <div class="text-3xl">🎓</div>
+    <div>
+      <h3 class="font-semibold text-lg">S1 Teknik Informatika</h3>
+      <p class="text-mut">Universitas Islam Riau, Pekanbaru · Sedang menyelesaikan skripsi</p>
+    </div>
+  </article>
+</section>
+
+<section id="kontak" class="sec">
+  <h2>Kontak</h2>
+  <div class="reveal rounded-3xl p-8 md:p-10 text-white bg-gradient-to-br from-ac to-ac2">
+    <h3 class="text-2xl md:text-3xl font-bold text-balance">Mari bekerja sama</h3>
+    <p class="mt-2 max-w-lg opacity-90">Terbuka untuk posisi magang maupun junior developer (web/mobile). Silakan hubungi saya melalui email.</p>
+    <div class="flex flex-wrap gap-3 mt-6 text-sm">
+      <a href="mailto:gilangrahmadani013@gmail.com" class="bg-white text-black font-medium px-5 py-2.5 rounded-full no-underline hover:scale-105 transition break-all">gilangrahmadani013@gmail.com</a>
+      <a href="tel:+6281935907767" class="bg-white/20 font-medium px-5 py-2.5 rounded-full no-underline hover:bg-white/30 transition">0819-3590-7767</a>
+      <a href="https://www.linkedin.com/in/gilang-rahmadani-53415135b/" target="_blank" rel="noopener" class="bg-white/20 font-medium px-5 py-2.5 rounded-full no-underline hover:bg-white/30 transition">LinkedIn</a>
+      <a href="https://github.com/Banggilz" target="_blank" rel="noopener" class="bg-white/20 font-medium px-5 py-2.5 rounded-full no-underline hover:bg-white/30 transition">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer class="mt-14 text-center text-sm text-mut">© Gilang Rahmadani</footer>
+</main>
+
+<script>
+const projects = [
+  { icon: '☕', title: 'Sistem Informasi Manajemen Coffee Shop', sub: 'Studi kasus Kuon Café, Pekanbaru', wide: true,
+    desc: 'Aplikasi web untuk membantu pemilik kafe mengelola operasional harian secara terpusat, sebagai alternatif aplikasi kasir komersial yang generik dan berlangganan.',
+    pts: ['Backend RESTful API Laravel 11, frontend React.js (Vite)', 'Modul penjualan, keuangan, pegawai (absensi, reward &amp; punishment), menu, bahan baku, dan riwayat stok', 'Perancangan: use case, ERD 11 tabel, DFD tiga level, flowchart, hierarchy chart', 'Metode Waterfall, diuji dengan Black Box Testing dan SUS'],
+    tags: ['Laravel 11', 'React.js', 'Vite', 'MySQL', 'REST API'], url: 'https://kuon-cafe-demo.vercel.app/' },
+  { icon: '🧩', title: 'Aplikasi Web PBK (Tugas 5)', sub: 'Pemrograman Berbasis Komponen · Frontend Web',
+    desc: 'Pengembangan antarmuka web berbasis komponen interaktif untuk mata kuliah Pemrograman Berbasis Komponen.',
+    tags: ['Frontend', 'Komponen', 'Vercel'], url: 'https://pbk5-gilang.vercel.app/' },
+  { icon: '🚀', title: 'Aplikasi Web UAS Praktikum PBK', sub: 'Pemrograman Berbasis Komponen · Frontend Web',
+    desc: 'Proyek akhir praktikum dengan arsitektur komponen modular dan antarmuka responsif.',
+    tags: ['Frontend', 'Responsif', 'Vercel'], url: 'https://uas-prakpbk-gilang4c.vercel.app/' }
+];
+document.getElementById('projects').innerHTML = projects.map(p => `
+  <article class="card reveal ${p.wide ? 'md:col-span-2' : ''}">
+    <div class="h-24 grid place-items-center text-5xl bg-gradient-to-br from-ac/20 to-ac2/20">${p.icon}</div>
+    <div class="p-6">
+      <h3 class="text-xl font-bold text-balance">${p.title}</h3>
+      <p class="text-sm text-mut mb-3">${p.sub}</p>
+      <p>${p.desc}</p>
+      ${p.pts ? `<ul class="list-disc pl-5 mt-3 space-y-1 text-sm text-mut">${p.pts.map(t => `<li>${t}</li>`).join('')}</ul>` : ''}
+      <div class="flex flex-wrap gap-2 mt-4">${p.tags.map(t => `<span class="chip">${t}</span>`).join('')}</div>
+      <a class="btn fill inline-block mt-5" href="${p.url}" target="_blank" rel="noopener">Demo Langsung ↗</a>
+    </div>
+  </article>`).join('');
+
+const skills = {
+  'Frontend': ['React.js', 'Vite', 'HTML · CSS · JavaScript'],
+  'Backend': ['Laravel 11', 'REST API', 'MySQL'],
+  'Lainnya': ['Pengembangan Mobile', 'Google Apps Script', 'draw.io (UML, ERD, DFD)']
+};
+document.getElementById('skills').innerHTML = Object.entries(skills).map(([k, v]) => `
+  <div class="card reveal p-5"><h3 class="font-semibold mb-3 text-ac">${k}</h3>
+  <div class="flex flex-wrap gap-2">${v.map(s => `<span class="chip">${s}</span>`).join('')}</div></div>`).join('');
+</script>
+</body>
+</html>
